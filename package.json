@@ -1,0 +1,12 @@
+{
+    "name": "LABIOT",
+    "description": "koppeling met s71200 siemens",
+    "version": "0.0.1",
+    "dependencies": {},
+    "node-red": {
+        "settings": {
+            "flowFile": "flowslabiot.json",
+            "credentialsFile": "flowslabiot_cred.json"
+        }
+    }
+}
